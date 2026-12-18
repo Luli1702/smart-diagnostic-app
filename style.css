@@ -1,5 +1,5 @@
 :root{
-  color-scheme:light;
+  color-scheme:dark;
   --ink:#12303a;          /* texte et en-tête */
   --accent:#a85a00;       /* boutons actifs, valeurs clés (blanc dessus : contraste 5:1) */
   --accent-soft:#d98a1f;  /* barres de votes */
